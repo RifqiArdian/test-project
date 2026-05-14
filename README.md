@@ -63,7 +63,7 @@ go mod download
 
 6. Start the server
 ```bash
-go run cmd/server/main.go
+go run src/cmd/server/main.go
 ```
 
 Server will be running on `http://localhost:8080`
@@ -112,17 +112,18 @@ go test -cover ./...
 
 ```
 test-project/
-├── cmd/server/              # Application entry point
-├── internal/auth/           # Core auth module
-│   ├── domain/             # Business logic & entities
-│   ├── application/        # Use cases
-│   └── infrastructure/     # External services
-├── pkg/                     # Shared packages
-│   ├── errors/             # Error definitions
-│   ├── response/           # Response formatting
-│   └── config/             # Configuration
-├── migrations/             # Database migrations
-├── tests/                  # Test suites
+├── src/
+│   ├── cmd/server/              # Application entry point
+│   ├── internal/auth/           # Core auth module
+│   │   ├── domain/             # Business logic & entities
+│   │   ├── application/        # Use cases
+│   │   └── infrastructure/     # External services
+│   ├── pkg/                     # Shared packages
+│   │   ├── errors/             # Error definitions
+│   │   ├── response/           # Response formatting
+│   │   └── config/             # Configuration
+│   ├── migrations/             # Database migrations
+│   └── tests/                  # Test suites
 │   ├── unit/              # Unit tests
 │   ├── integration/       # Integration tests
 │   └── e2e/               # End-to-end tests
