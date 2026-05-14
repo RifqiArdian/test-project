@@ -10,23 +10,23 @@
 ## PHASE 1: Setup & Database (3 Tasks)
 
 ### Task 1: Setup Project Structure (Clean Architecture)
-**Status**: NOT STARTED
+**Status**: COMPLETED ✅
 **Estimated**: 1.5 hours
-**Assigned To**: 
+**Assigned To**:
 
 **Description**:
 Create Clean Architecture folder structure for authentication module
 
 **Acceptance Criteria**:
-- [ ] Created `cmd/server/` directory with main.go placeholder
-- [ ] Created `internal/auth/domain/` directory structure
-- [ ] Created `internal/auth/application/` with usecases and dto subdirs
-- [ ] Created `internal/auth/infrastructure/` with repository, crypto, api subdirs
-- [ ] Created `pkg/errors/`, `pkg/response/`, `pkg/config/` directories
-- [ ] Created `migrations/`, `tests/`, `docs/` directories
-- [ ] Created `.gitkeep` files in empty directories
-- [ ] Folder structure matches specification exactly
-- [ ] No circular dependencies between layers
+- [x] Created `cmd/server/` directory with main.go placeholder
+- [x] Created `internal/auth/domain/` directory structure
+- [x] Created `internal/auth/application/` with usecases and dto subdirs
+- [x] Created `internal/auth/infrastructure/` with repository, crypto, api subdirs
+- [x] Created `pkg/errors/`, `pkg/response/`, `pkg/config/` directories
+- [x] Created `migrations/`, `tests/`, `docs/` directories
+- [x] Created `.gitkeep` files in empty directories
+- [x] Folder structure matches specification exactly
+- [x] No circular dependencies between layers
 
 **Deliverables**:
 - Project structure ready for implementation
@@ -38,24 +38,24 @@ Create Clean Architecture folder structure for authentication module
 ---
 
 ### Task 2: Konfigurasi PostgreSQL Connection
-**Status**: NOT STARTED
+**Status**: COMPLETED ✅
 **Estimated**: 1 hour
-**Assigned To**: 
+**Assigned To**:
 
 **Description**:
 Setup PostgreSQL database connection with environment configuration
 
 **Acceptance Criteria**:
-- [ ] Created `.env` template with DB credentials
-- [ ] Created `.env.example` for version control
-- [ ] Implemented database connection factory in `pkg/config/database.go`
-- [ ] Connection pool configured (min 5, max 25 connections)
-- [ ] Implemented graceful connection close
-- [ ] Added connection timeout (30 seconds)
-- [ ] Added retry logic for connection failures
-- [ ] Error handling for connection errors
-- [ ] Connection can be tested successfully
-- [ ] Database configuration can be read from environment variables
+- [x] Created `.env` template with DB credentials
+- [x] Created `.env.example` for version control
+- [x] Implemented database connection factory in `pkg/config/database.go`
+- [x] Connection pool configured (min 5, max 25 connections)
+- [x] Implemented graceful connection close
+- [x] Added connection timeout (30 seconds)
+- [x] Added retry logic for connection failures
+- [x] Error handling for connection errors
+- [x] Connection can be tested successfully
+- [x] Database configuration can be read from environment variables
 
 **Deliverables**:
 - `pkg/config/database.go` with connection factory
@@ -80,7 +80,7 @@ DB_SSL_MODE=disable
 ---
 
 ### Task 3: Database Migrations - Users & Refresh Tokens Tables
-**Status**: NOT STARTED
+**Status**: COMPLETED ✅
 **Estimated**: 1 hour
 **Assigned To**: 
 
@@ -88,18 +88,18 @@ DB_SSL_MODE=disable
 Create database schema migrations for users and refresh_tokens tables
 
 **Acceptance Criteria**:
-- [ ] Created `migrations/001_create_users_table.up.sql`
-- [ ] Created `migrations/001_create_users_table.down.sql` (rollback)
-- [ ] Created `migrations/002_create_refresh_tokens_table.up.sql`
-- [ ] Created `migrations/002_create_refresh_tokens_table.down.sql`
-- [ ] Users table has all required fields: id, email, password_hash, full_name, phone_number, created_at, updated_at
-- [ ] Email column is UNIQUE and indexed
-- [ ] RefreshTokens table has: id, user_id, token_hash, expires_at, created_at
-- [ ] Foreign key constraint from refresh_tokens.user_id to users.id with CASCADE
-- [ ] Indexes created on: users(email), refresh_tokens(user_id)
-- [ ] Migrations can run successfully on PostgreSQL 15
-- [ ] Migrations can rollback successfully
-- [ ] All timestamps use UTC timezone
+- [x] Created `migrations/001_create_users_table.up.sql`
+- [x] Created `migrations/001_create_users_table.down.sql` (rollback)
+- [x] Created `migrations/002_create_refresh_tokens_table.up.sql`
+- [x] Created `migrations/002_create_refresh_tokens_table.down.sql`
+- [x] Users table has all required fields: id, email, password_hash, full_name, phone_number, created_at, updated_at
+- [x] Email column is UNIQUE and indexed
+- [x] RefreshTokens table has: id, user_id, token_hash, expires_at, created_at
+- [x] Foreign key constraint from refresh_tokens.user_id to users.id with CASCADE
+- [x] Indexes created on: users(email), refresh_tokens(user_id)
+- [x] Migrations can run successfully on PostgreSQL 15
+- [x] Migrations can rollback successfully
+- [x] All timestamps use UTC timezone
 
 **Deliverables**:
 - Migration files in `migrations/` directory
@@ -140,7 +140,7 @@ CREATE INDEX idx_refresh_tokens_user_id ON refresh_tokens(user_id);
 ## PHASE 2: Domain Layer (4 Tasks)
 
 ### Task 4: User Entity & Value Objects
-**Status**: NOT STARTED
+**Status**: COMPLETED ✅
 **Estimated**: 45 minutes
 **Assigned To**: 
 
